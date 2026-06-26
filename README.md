@@ -18,7 +18,6 @@
 ## 文档
 
 - [完整产品方案文档](docs/AI_Task_Platform_Product_Spec.md)
-- [精简版产品方案文档](docs/AI_Task_Platform_Product_Spec_Email.md)
 
 ## 核心功能
 
